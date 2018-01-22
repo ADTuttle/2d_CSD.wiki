@@ -11,3 +11,4 @@ Should be simple.
 3. Modify the Makefile. Changing the Petsc_dir path at the top will do.
 4. Run "make csd" or "make debug" to build the "csd" executable. 
 5. ./csd and it's good to go. The run can be modified with any Petsc options menu things and will be taken into account. 
+
